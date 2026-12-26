@@ -1,0 +1,85 @@
+{
+  "paper_doi": "10.1093/cybsec/tyae025",
+  "scenarios": {
+    "Figure_1_Survey_a_w1": {
+      "D_X_pregnant": true,
+      "R_X_pregnant": false,
+      "O_X_pregnant": true,
+      "traceable_a": false,
+      "traceable_b": true,
+      "k2_traceable_a": true
+    },
+    "Figure_2_Survey_a_w1": {
+      "D_X_pregnant": false,
+      "R_X_pregnant": true,
+      "O_X_pregnant": true,
+      "R_X_husband_b_own": false,
+      "R_exists_husband_b": true,
+      "R_k2_husband_b": true
+    },
+    "Figure_3_Survey_a_w1": {
+      "D_X_pregnant": false,
+      "R_X_pregnant": false,
+      "O_X_pregnant": true
+    }
+  },
+  "undefinability_theorems": {
+    "theorem_1_R_undefinable": {
+      "algebra_closed_under_bang_O_D": true,
+      "Rxp_outside_algebra": true,
+      "Rxp_truth_set": [
+        [
+          "u",
+          "b"
+        ],
+        [
+          "w",
+          "b"
+        ]
+      ],
+      "passed": true
+    },
+    "theorem_2_O_undefinable": {
+      "algebra_closed_under_bang_R_D": true,
+      "Oxp_outside_algebra": true,
+      "Oxp_truth_set": [
+        [
+          "t",
+          "a"
+        ],
+        [
+          "u",
+          "a"
+        ]
+      ],
+      "passed": true
+    },
+    "theorem_3_D_undefinable": {
+      "algebra_closed_under_bang_O_R": true,
+      "Dxp_outside_algebra": true,
+      "Dxp_truth_set": [
+        [
+          "u",
+          "b"
+        ],
+        [
+          "w",
+          "a"
+        ]
+      ],
+      "passed": true
+    }
+  },
+  "axioms_soundness": {
+    "A1_Truth_O": true,
+    "A2_Introspection_DeRe": true,
+    "A3_Negative_Introspection_O_D": true,
+    "A4_Distributivity_O_D_R": true,
+    "A5_Monotonicity_Modal_and_Trace": true,
+    "A6_Overt_Knowledge_D_R": true,
+    "A7_Introspection_Traceability": true,
+    "A8_DataFree_Knowledge": true,
+    "A9_Traceable_Data": true
+  },
+  "all_verified": true
+}

@@ -1,0 +1,53 @@
+{
+  "project_id": "DT098",
+  "project_name": "Differential Privacy for Security Log Statistics & De Re/De Dicto Logic Replication",
+  "paper_doi": "10.1093/cybsec/tyae025",
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "epsilon_grid": [
+    0.05,
+    0.1,
+    0.25,
+    0.5,
+    1.0,
+    2.0,
+    5.0,
+    10.0
+  ],
+  "delta": 1e-05,
+  "n_trials_per_seed": 40,
+  "dataset": {
+    "name": "SecLogAlert-DP-2026",
+    "version": "1.0.0",
+    "license": "CC0-1.0 (Synthetic Academic Dataset)",
+    "n_hosts": 120,
+    "n_days": 60,
+    "base_seed": 202612,
+    "duplicate_injection_rate": 0.03,
+    "train_ratio": 0.65,
+    "val_ratio": 0.15,
+    "test_ratio": 0.2
+  },
+  "queries": {
+    "Q1_window_count": {
+      "sensitivity_l1": 1.0,
+      "sensitivity_l2": 1.0,
+      "clip_bound": 1
+    },
+    "Q2_severity_histogram": {
+      "bins": 4,
+      "sensitivity_l1": 1.0,
+      "sensitivity_l2": 1.0
+    },
+    "Q3_alert_rate_threshold": {
+      "sensitivity_l1": 1.0,
+      "clip_per_user_window": 1
+    }
+  },
+  "bootstrap_iterations": 1000
+}

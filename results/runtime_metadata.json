@@ -1,0 +1,33 @@
+{
+  "python_version": "3.10.16",
+  "os": "Linux-4.19.0-gvisor-x86_64-with-glibc2.36",
+  "opendp_installed": false,
+  "tau_star_locked_on_val": 3.005,
+  "upper_clip_from_train_p995": 12.0,
+  "exact_baseline_test": {
+    "MAE": 0.0,
+    "RMSE": 0.0,
+    "RelErr": 0.0,
+    "FlipRate": 0.0,
+    "DecisionStability": 1.0,
+    "ACC_at_tau": 0.95,
+    "F1_at_tau": 0.8807947019867549,
+    "Precision_at_tau": 0.86084142394822,
+    "Recall_at_tau": 0.9016949152542373,
+    "AUROC": 0.9830937754422323,
+    "AUPRC": 0.9393794034051678,
+    "TN": 1102,
+    "FP": 43,
+    "FN": 29,
+    "TP": 266
+  },
+  "total_runtime_seconds": 192.636,
+  "peak_memory_mb": 26.43,
+  "avg_ms_per_release_by_mechanism": {
+    "Adaptive_Clamped_DP": 23.9106,
+    "Analytic_Gaussian": 24.9007,
+    "Gaussian_Classical": 24.3837,
+    "Laplace": 24.1139
+  },
+  "total_experiment_runs": 6400
+}

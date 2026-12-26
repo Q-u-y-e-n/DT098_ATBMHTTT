@@ -1,0 +1,17 @@
+{
+  "train_val_host_overlap": 0,
+  "train_test_host_overlap": 0,
+  "val_test_host_overlap": 0,
+  "duplicate_rows_in_clean": 0,
+  "zero_leakage_verified": true,
+  "split_sizes": {
+    "train": 4680,
+    "val": 1080,
+    "test": 1440
+  },
+  "incident_prevalence": {
+    "train": 0.2079,
+    "val": 0.2009,
+    "test": 0.2049
+  }
+}

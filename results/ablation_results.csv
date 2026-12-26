@@ -1,0 +1,6 @@
+variant,MAE_mean,RMSE_mean,FlipRate_mean,F1_mean,AUROC_mean,AUPRC_mean
+Full: Adaptive_Clamped_DP (Analytic + Clamp),2.096,2.8704,0.2912,0.5214,0.8192,0.6113
+w/o Clamping (Analytic_Gaussian only),2.9734,3.7264,0.2912,0.5214,0.8221,0.6197
+w/o Analytic (Classical Gaussian + Clamp),2.5594,3.5352,0.3318,0.4774,0.7677,0.4992
+w/o Both (Classical Gaussian only),3.8614,4.8393,0.3318,0.4774,0.7725,0.5222
+Baseline: Standard Laplace,1.0003,1.4131,0.1103,0.7329,0.9502,0.8813

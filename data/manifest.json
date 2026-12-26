@@ -1,0 +1,54 @@
+{
+  "dataset_name": "SecLogAlert-DP-2026",
+  "version": "1.0.0",
+  "generated_at_utc": "2026-12-13T14:12:07Z",
+  "license": "CC0-1.0 (Synthetic Academic Dataset)",
+  "source": "Synthetic SOC security alert telemetry generated via deterministic Poisson-campaign simulator (No mandatory dataset)",
+  "base_seed": 202612,
+  "files": {
+    "seclog_alerts_raw.csv": {
+      "rows": 7416,
+      "sha256": "7edb8f5b4df5f8e7c243f23e3040102580067bcf12e59fd6714a0392b2916ea1"
+    },
+    "seclog_alerts_clean.csv": {
+      "rows": 7200,
+      "duplicates_removed": 216,
+      "missing_values": 0,
+      "sha256": "4775ff9807d8176b51184f1ef12d40ec780e0c6814e815693ef466c45b6ab591"
+    }
+  },
+  "schema": {
+    "event_window_id": "object",
+    "date": "object",
+    "day_index": "int64",
+    "host_id": "object",
+    "department": "object",
+    "split": "object",
+    "dominant_alert_type": "object",
+    "count_low": "int64",
+    "count_medium": "int64",
+    "count_high": "int64",
+    "count_critical": "int64",
+    "total_alerts": "int64",
+    "high_crit_alerts": "int64",
+    "is_incident": "int64"
+  },
+  "split_summary": {
+    "train": {
+      "rows": 4680,
+      "unique_hosts": 78,
+      "incident_rate": 0.2079
+    },
+    "val": {
+      "rows": 1080,
+      "unique_hosts": 18,
+      "incident_rate": 0.2009
+    },
+    "test": {
+      "rows": 1440,
+      "unique_hosts": 24,
+      "incident_rate": 0.2049
+    }
+  },
+  "host_overlap_across_splits": 0
+}
